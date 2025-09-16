@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistem Kehadiran Mahasiswa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>Sistem Kehadiran Mahasiswa</h1>
+      <p>Absensi Online • Mudah & Cepat</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="form-section">
+      <h2>Form Kehadiran</h2>
+      <form>
+        <label>Nama Lengkap
+          <input type="text" name="nama" placeholder="Masukkan nama" required>
+        </label>
+        <label>NIM
+          <input type="text" name="nim" placeholder="Masukkan NIM" required>
+        </label>
+        <label>Kelas
+          <select name="kelas">
+            <option>TI-1A</option>
+            <option>TI-1B</option>
+            <option>MI-1A</option>
+          </select>
+        </label>
+        <label>Tanggal
+          <input type="date" name="tanggal" required>
+        </label>
+        <label>Status Kehadiran
+          <select name="status">
+            <option>Hadir</option>
+            <option>Izin</option>
+            <option>Sakit</option>
+            <option>Alpha</option>
+          </select>
+        </label>
+        <button type="submit" class="btn">Kirim Kehadiran</button>
+      </form>
+    </section>
+
+    <section class="table-section">
+      <h2>Daftar Kehadiran</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>NIM</th>
+            <th>Kelas</th>
+            <th>Tanggal</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Ahmad Saiful</td>
+            <td>2018123001</td>
+            <td>TI-1A</td>
+            <td>2025-09-16</td>
+            <td><span class="status hadir">Hadir</span></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Siti Nur</td>
+            <td>2018123002</td>
+            <td>TI-1A</td>
+            <td>2025-09-16</td>
+            <td><span class="status izin">Izin</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Sistem Kehadiran Mahasiswa | Dibuat dengan ❤️ HTML & CSS</p>
+  </footer>
+</body>
+</html>
